@@ -1,6 +1,6 @@
 Welcome to the MCK_Bootcamp wiki!
 
-1.** short Summary of whole API testing followed by POST with Anonymous and Type Class and Generic. post vs put vs patch**
+**1.short Summary of whole API testing followed by POST with Anonymous and Type Class and Generic. post vs put vs patch**
 https://thoughtworks.zoom.us/rec/share/1fxMKrvZz2xJb6fx7kH6AfcCHaq4aaa81CAX-KAOy0rr3c77EyyyKlWuniwBrHeK 
 Password: 6A#548#W
 
@@ -22,13 +22,13 @@ https://thoughtworks.zoom.us/rec/share/6fZxcrWr0T5JQdbk01vyRZc5PoHOeaa8gCAc__ZZn
 
 
 
-API Testing slides
+**API Testing slides**
 https://docs.google.com/presentation/d/1KYasAl1RoU80dmnxLZVHtdyRrPjjSCkE7_TN52J5eDc/edit#slide=id.p
 
-JavaScript Slides 
+**JavaScript Slides **
  https://docs.google.com/presentation/d/12S7sR5-jm23qIQYyNvfHW8sKYn7EXBYsLem_JfYd1V4/edit#slide=id.g85078d725e_0_167
 
-Miscellaneous 
+**Miscellaneous **
 https://www.slideshare.net/ManojKumar103/async-webdriverjs
 https://quicktype.io/
 https://dev.to/lydiahallie/javascript-visualized-promises-async-await-5gke
